@@ -10,7 +10,7 @@ package org.pablous.system.model;
  */
 public class User {
 
-    private String id_user;
+    private String idUser;
     private String email;
     private String name;
     private String lastname;
@@ -18,13 +18,32 @@ public class User {
     private String user;
 
 //costructores
+
+    public User(String id_user, String email, String name, String lastname, String password, String user) {
+        this.idUser = id_user;
+        this.email = email;
+        this.name = name;
+        this.lastname = lastname;
+        this.password = password;
+        this.user = user;
+    }
+    
+     public User(String id_user, String email, String name, String lastname, String user) {
+        this.idUser = id_user;
+        this.email = email;
+        this.name = name;
+        this.lastname = lastname;
+        this.user = user;
+    }
+    
+    
 //guetters and settes
     public String getId_user() {
-        return id_user;
+        return idUser;
     }
 
     public void setId_user(String id_user) {
-        this.id_user = id_user;
+        this.idUser = id_user;
     }
 
     public String getEmail() {
