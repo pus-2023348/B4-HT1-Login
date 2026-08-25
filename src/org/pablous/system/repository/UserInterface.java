@@ -11,6 +11,4 @@ import org.pablous.system.model.User;
  * @author informatica
  */
 public class UserInterface {
-
-    void create(User user);
 }

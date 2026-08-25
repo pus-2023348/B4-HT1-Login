@@ -12,27 +12,28 @@ import javafx.stage.Stage;
  * @author informatica
  */
 public class SceneManager {
+
     private static SceneManager instanciaSceneManager;
     private Stage stagePrincipal;
-    
 
     public SceneManager() {
     }
-    
-    public static SceneManager getInstanciaSceneManager(){
-        if (instanciaSceneManager == null)
+
+    public static SceneManager getInstanciaSceneManager() {
+        if (instanciaSceneManager == null) {
             instanciaSceneManager = new SceneManager();
+        }
         return instanciaSceneManager;
     }
-    
-    public void changeScene(Scene scene){
-        try{
+
+    public void changeScene(Scene scene) {
+        try {
             stagePrincipal.setScene(scene);
             stagePrincipal.sizeToScene();
             stagePrincipal.show();
-        }catch(NullPointerException objetoNulo){
+        } catch (NullPointerException objetoNulo) {
             //Alert
-            
+
         }
     }
 
@@ -43,8 +44,5 @@ public class SceneManager {
     public void setStagePrincipal(Stage stagePrincipal) {
         this.stagePrincipal = stagePrincipal;
     }
-    
-    
-    
-    
+
 }
